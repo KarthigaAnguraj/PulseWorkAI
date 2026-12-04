@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Karthi</h1>
+
+
+
+
+    <script>
+        // declaration of a function
+        function greet(name,age=20){
+            console.log("Morning" + name + age);
+        }
+        greet("Karthi");
+        greet("Aish",20);
+       /// Types of Function
+       /// 1.Anonymous Function,Nameless Function
+       let fun=function ()
+       {
+        console.log("I am a Anonymous Function");
+       
+       }
+       fun();
+       // Arrow Function :It is a simple and a shortcut way to define a function
+       // ()=>{}
+       ()=>{
+        console.log("I am a Arrow function");
+       }
+       const add=(a,b)=>{
+        return a+b;
+       }
+       console.log(add(10,20));
+       let arr=()=>{
+        console.log("I am a Arrow function");
+       }
+       arr();
+       // Array
+       let arr1=[30,40,20,10];
+       for(let i=0;i<arr1.length;i++)
+       {
+        console.log(arr1[i]);
+       }
+       
+
+       //objects : container which stores Key-value pairs
+       let car={
+        name:"Porsche",
+        price:"10 cr",
+        color:"black"
+       }
+       let p="price";
+       console.log(car[p]); 
+       console.log(car.name); // dot notation
+       console.log(car["price"]); // square notation
+
+       // Array of Objects : it is a container,collection of objects, similar structure.
+       // let a=[ {},{},{} ]
+       /*let a=[
+            {name:"Karthi",age:18},
+            {name:"Sharuk",age:20},
+            {name:"Aishhh",age:19}
+       ]
+       // console.log(a[0].name); forEach-camelcase
+       a.map((element,index,array)=>{
+        console.log(element.name);
+       })
+        */
+
+       let a=[
+            {name:"Karthi",age:18},
+            {name:"Sharuk",age:20},
+            {name:"Aishhh",age:19}
+       ]
+       // console.log(a[0].name); forEach-camelcase
+       let maps=a.forEach((element,index,array)=>{
+        console.log(index);
+        return element.age*2;
+       })
+       console.log(maps);
+
+
+
+    </script>
+</body>
+</html>
